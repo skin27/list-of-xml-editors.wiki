@@ -1,0 +1,1489 @@
+<h2>List of XML Editors</h2>
+
+Below is a list of XML Editors. It's just a list. No feature comparison or recommendation. 
+
+{| class="wikitable sortable collapsible" border="1"
+|+ 
+|-
+! scope="col" | Name
+! scope="col" class="unsortable" | Version
+! scope="col" | Software license
+! scope="col" | Type
+! scope="col" class="unsortable" | Homepage
+
+|-
+|Adobe Framemaker
+|2019
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.adobe.com/products/framemaker.html
+
+|-
+|Alternate Textbrowser
+|3.390
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|Standalone
+|http://www.alternate-tools.com/pages/c_textbrowser.php?lang=ENG
+
+|-
+|[http://en.wikipedia.org/wiki/Arbortext Arbortext]
+|6.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.ptc.com/product/arbortext/editor
+
+|-
+|Edit Pad Pro
+|7.6.5
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.editpadpro.com/editxml.html
+
+|-
+|EditiX
+|2019
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.editix.com/index.html
+
+|-
+|FontoXML
+|7.6.2
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|https://documentation.fontoxml.com/editor/latest/release-notes-3098633.html
+
+|-
+|HTML-KIT
+|2017.03.21
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.htmlkit.com/
+
+|-
+|IQ-XML
+|6.0.9056
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|Plugin
+|http://www.paresi.net/clarion/
+
+|-
+|[http://en.wikipedia.org/wiki/Jedit Jedit XML Plugin]
+|5.5.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|Plugin
+|http://www.jedit.org/
+
+|-
+|Komodo IDE
+|11
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.activestate.com/downloads#4
+
+|-
+|Liquid XML Studio
+|2019
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.liquid-technologies.com/
+
+|-
+|Lope Edit
+|5.8
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|[https://www.lopesoft.com/index.php/en/lopeedit/changelog http://www.lopesoft.com/en/lopeedit/download]
+
+|-
+|MyEclipse
+|2019.4.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.myeclipseide.com/module-htmlpages-display-pid-15.html
+
+|-
+|[http://en.wikipedia.org/wiki/Notepad%2B%2B Notepad++ XML Tools]
+|2.4.11
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|Plugin
+|http://sourceforge.net/projects/npp-plugins/files/XML%20Tools/
+
+|-
+|[http://en.wikipedia.org/wiki/Oxygen_XML_Editor Oxygen XML Editor]
+|21.1
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.oxygenxml.com/
+
+|-
+|Qxmledit
+|0.9.13
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|Standalone
+|[http://qxmledit.org/ http://code.google.com/p/qxmledit/]
+
+|-
+|Smart Dataset-XML Viewer 
+|2018-06-21
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|Standalone
+|https://sourceforge.net/projects/smart-sds-xml-viewer/
+
+|-
+|StructuredXmlEditor
+|1.8.0
+|Apache
+|Standalone
+|https://github.com/infinity8/StructuredXmlEditor
+
+|-
+|Stylus Studio
+|X16
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.stylusstudio.com/
+
+|-
+|[http://en.wikipedia.org/wiki/VEX VEX]
+|1.2
+|[http://en.wikipedia.org/wiki/Eclipse_Public_License EPL]
+|Plugin
+|http://marketplace.eclipse.org/content/vex
+
+|-
+|Webtools Platform
+|3.13
+|[http://en.wikipedia.org/wiki/Eclipse_Public_License EPL]
+|Plugin
+|http://www.eclipse.org/webtools/
+
+|-
+|[http://en.wikipedia.org/wiki/XMetaL XMetaL]
+|14.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://na.justsystems.com/content-xmetal-author
+
+|-
+|XML Tree Editor
+|0.1.0.32
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|Standalone
+|http://sourceforge.net/projects/xmltreeeditor
+
+|-
+|XMLBlueprint
+|16.190615
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.xmlblueprint.com/
+
+|-
+|XMLFox
+|8.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|Standalone
+|http://www.xmlfox.com/download.htm
+
+|-
+|XMLMind
+|9.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.xmlmind.com/xmleditor/
+
+|-
+|Xmplify
+|1.9.1
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://xmplifyapp.com
+
+|-
+|[http://en.wikipedia.org/wiki/XMLSpy XMLSpy]
+|2019
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://www.altova.com/xmlspy.html
+
+|-
+|Xponent XML Max
+|4.6.0.2
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|Standalone
+|http://xponentsoftware.com/
+
+|-
+|XSEMMEL
+|09-APR-2017
+|[http://en.wikipedia.org/wiki/BSD_license BSD]
+|Standalone
+|https://github.com/fcarver/xsemmel
+
+|-
+|Xonomy
+|3.5.0
+|[http://en.wikipedia.org/wiki/MIT_license MIT]
+|Standalone
+|https://github.com/michmech/xonomy/
+
+|}
+
+<h2>Archive: List of XML editors</h2>
+
+The following list contains XML editors that a not actively contained. Links may or not may work. Some projects are still downloadable and still good XML to use (For example XML Notepad or XML Copy Editor).
+
+{| class="wikitable mw-sortable mw-collapsible mw-collapsed" border="1"
+|
+|-
+! scope="col" | Name (Wikipedia link)
+! scope="col" class="unsortable" | Version
+! scope="col" | Software license
+! scope="col" | Active
+! scope="col" | Type
+! scope="col" class="unsortable" | Homepage
+
+|-
+|Ag101
+|3.2.2
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/ag101/files/
+
+|-
+|Antenna XML Editor
+|3.2
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.antennahouse.com
+
+|-
+|AntillesXML
+|2.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.data2type.de/software/antillesxml/
+
+|-
+|AjRa XML Editor
+|1.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/ajraxmleditor/
+
+|-
+|[http://en.wikipedia.org/wiki/Amaya Amaya]
+|11.4.4
+|[http://en.wikipedia.org/wiki/W3C_Software_Notice_and_License W3C]
+|No
+|Standalone
+|http://www.w3.org/Amaya/
+
+|-
+|Angur
+|1.0.1
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/angur/
+
+|-
+|as3-xmltexteditor
+|?
+|[http://en.wikipedia.org/wiki/MIT_License MIT]
+|No
+|Standalone
+|http://www.ohloh.net/p/as3-xmltexteditor
+
+|-
+|AWS XML Editor (XMS)
+|5.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Plugin
+|http://www.aws-dms.com/temp.php?use=templates/download.xml
+
+|-
+|Barium Visual Xsl Transformer
+|1.5
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|[http://barium-visual-xsl-transformer.soft112.com/ http://www.dunnsolutions.co.uk/products/visualxsltransformer/barium.html]
+
+|-
+|Batch XML Modifier
+|1.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|https://sourceforge.net/projects/batch-xml-modifier
+
+|-
+|Beacon editor
+|0.5 beta
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|
+
+|-
+|Bonodi XML Editor
+|2.12
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.download3000.com/download_35300.html
+
+|-
+|Butterfly
+|1.1
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|https://sourceforge.net/projects/butterflyxml/
+
+|-
+|Buzz
+|Buzz2015
+|?
+|No
+|Standalone
+|http://buzz.sourceforge.net/
+
+|-
+|BXE
+|1.1.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://freecode.com/projects/bitfluxeditor
+
+|-
+|CE Viewer
+|1.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|
+
+|-
+|CEDIT XML
+|?
+|?
+|No
+|Standalone
+|http://sourceforge.net/projects/ceditxml/
+
+|-
+|Civ4 Mod Editor
+|alpha 1
+|?
+|No
+|Standalone
+|http://sourceforge.net/projects/c4me/
+
+|-
+|codefunk XML Editor
+|Release 1
+|?
+|No
+|Standalone
+|http://sourceforge.net/projects/codefunkxmledit/
+
+|-
+|Conglomerate
+|0.9.1
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://www.conglomerate.org/
+
+|-
+|crXML
+|1.20
+|[http://en.wikipedia.org/wiki/MIT_License MIT]
+|No
+|Standalone
+|http://freshmeat.net/projects/crxml
+
+|-
+|Dataset Editor
+|0.2.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/dataseteditor/
+
+|-
+|Debugging XSLT stylesheets using the Saxon processor
+|1.0 alpha
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Plugin
+|
+
+|-
+|[http://en.wikipedia.org/wiki/Dexter Dexter]
+|0.9.9final
+|[http://en.wikipedia.org/wiki/Artistic_License Artistic Licence]
+|No
+|Standalone
+|http://code.google.com/p/dexter-xsl/
+
+|-
+|Dinamic XML Editor
+|1.0.1245
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|https://sourceforge.net/projects/dlxmleditor/
+
+|-
+|D-XMLManager
+|1.0 alpha8
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/dxmlmanager/
+
+|-
+|dom-editor
+|1.2
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://code.google.com/p/dom-editor/
+
+|-
+|Doctored.js
+|1.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://holloway.co.nz/doctored/
+
+|-
+|Easy XML Editor
+|1.7
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.edit-xml.com/index.htm
+
+|-
+|Eclipse XML - XSLT Editor
+|2.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Plugin
+|http://www.japisoft.com/exslt/
+
+|-
+|Eclipse XSLT
+|1.0.6
+|[http://en.wikipedia.org/wiki/Common_Public_License Common Public Licence]
+|No
+|Plugin
+|http://eclipsexslt.sourceforge.net/
+
+|-
+|Elf Data XML Editor
+|2.41
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://download.cnet.com/ElfData-XML-Editor/3000-2352_4-7661.html
+
+|-
+|EpcEdit
+|1.2.6
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://download.cnet.com/epcEdit/3000-7241_4-75863114.html
+
+|-
+|Essential XML Editor
+|1.6.4
+|[http://en.wikipedia.org/wiki/Mozilla_Public_License MPL]
+|No
+|Standalone
+|http://www.philo.de/xmledit/
+
+|-
+|EuroMath2
+|1.4.0
+|[http://en.wikipedia.org/wiki/Mozilla_Public_License MPL]
+|No
+|Plugin
+|http://euromath2.sourceforge.net/
+
+|-
+|ExamXML
+|5.50
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.a7soft.com/index.html
+
+|-
+|Excel XML Toolbox for Microsoft Office Excel 2003
+|?
+|?
+|No
+|Plugin
+|[https://msdn.microsoft.com/en-us/library/office/aa192869(v=office.11).aspx link]
+
+|-
+|eXed
+|1.0.0.0
+|[http://en.wikipedia.org/wiki/Artistic_License Artistic Licence]
+|No
+|Standalone
+|[http://exed.codeplex.com/]
+
+|-
+|[[Exchanger XML Editor|Exchanger XML]]
+|3.3.1
+|[http://en.wikipedia.org/wiki/Artistic_License Artistic Licence]
+|No
+|Standalone
+|http://code.google.com/p/exchangerxml/
+
+|-
+|ExtJS-xmleditor
+|r3
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://code.google.com/p/extjs-xmleditor/
+
+|-
+|EzXML Desktop
+|1.0.1 beta
+|[http://en.wikipedia.org/wiki/Eclipse_Public_License EPL]
+|No
+|Plugin
+|http://marketplace.eclipse.org/node/736
+
+|-
+|Flash XML Editor
+|2.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|
+
+|-
+|Free XML Editor
+|1.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://download.cnet.com/Free-XML-Editor/3000-2351_4-75989968.html
+
+|-
+|[http://en.wikipedia.org/wiki/Foxe Foxe]
+|2.4.2.431
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.firstobject.com/dn_editor.htm
+
+|-
+|GenDoc
+|1.0 beta5
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://gendiapo.sourceforge.net/news/
+
+|-
+|Greg's XML Editor
+|2.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://gregsxmleditor.codeplex.com/
+
+|-
+|Infox
+|1.1
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.pabloware.com/infox.html
+
+|-
+|iXedit
+|beta3
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://ixedit.sourceforge.net/
+
+|-
+|Java XML XPath Eclipse Templates
+|1.5
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Plugin
+|http://marketplace.eclipse.org/content/java-xml-xpath-eclipse-templates
+
+|-
+|Jaxe
+|3.5
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://jaxe.sourceforge.net/
+
+|-
+|Jcam
+|3.2.2
+|[http://en.wikipedia.org/wiki/Open_Software_License OSL]
+|No
+|Standalone
+|http://sourceforge.net/projects/camprocessor/
+
+|-
+|JSimplex
+|3.1
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/jsimplex/
+
+|-
+|Jsxe
+|0.5pre2
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://jsxe.sourceforge.net/
+
+|-
+|JXC
+|1.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://jxc.sourceforge.net/
+
+|-
+|KaliNews
+|2.0.6
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://peccatte.karefil.com/Kalinews/EN/
+
+|-
+|MEX
+|1.1
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://media4.obspm.fr/outils/mex/index.html
+
+|-
+|MegaEditor
+|alpha
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standaline
+|https://sourceforge.net/projects/megaeditor
+
+|-
+|More Motion
+|6.1
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://moremotion-xml-editor.soft32.com/
+
+|-
+|Morphon XML Editor
+|3.1.1
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|https://collab.itc.virginia.edu/wiki/toolbox/Morphon's%20Xml-editor.html
+
+|-
+|MyXmlia
+|1.2
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Plugin
+|http://archive.is/http://www.myxmlia.com/
+
+|-
+|NiaoXML
+|1.4.0.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://niao.de
+
+|-
+|Open Exeed
+|0.13
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://openexeed.sourceforge.jp/en/download.html
+
+|-
+|Peter's XML Editor
+|2.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.iol.ie/~pxe/download.html
+
+|-
+|Pollo
+|0.4
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://pollo.sourceforge.net/
+
+|-
+|PSGML
+|1.3.2
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Plugin
+|https://sourceforge.net/projects/psgml/
+
+|-
+|[http://en.wikipedia.org/wiki/Quark_XML_Author Quark XML Author]
+|4
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.quark.com/Products/Quark_XML_Author/
+
+|-
+|QuickXML
+|1.26
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://download.cnet.com/QuickXML/3000-7241_4-10246497.html
+
+|-
+|Reitec Xml Editor
+|1.3.2
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://download.cnet.com/REITEC-XML-Editor/3000-7241_4-75914605.html
+
+|-
+|Rinzo XML Editor
+|1.4.1
+|[http://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License GNU LGPL]
+|No
+|Plugin
+|http://marketplace.eclipse.org/content/rinzo-xml-editor
+
+|-
+|Schema-Locked XML editor
+|1.0
+|[http://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License GNU LGPL]
+|No
+|Plugin
+|http://sourceforge.net/projects/sloxed/
+
+|-
+|Serna XML Editor
+|4.4
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL], [http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|[https://github.com/ydirson/serna-free http://www.serna-xmleditor.com/]
+
+|-
+|SketchPath
+|3.5
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://qutoric.com/sketchpath/
+
+|-
+|Simple XML Editor
+|1.0.0.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.eztools-software.com/tools/XmlGui/default.asp
+
+|-
+|SIMQIN
+|2.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.simqin.com/EN/SIMQIN-Simple-XML-Editor.htm
+
+|-
+|Softcut OpenXML
+|1.0.6.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://download.cnet.com/SoftCut-OpenXML/3010-7241_4-10911570.html?tag=mncol
+
+|-
+|STDU XML Editor
+|1.0.105
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.stdutility.com/stdu-xml-editor.html
+
+|-
+|Steam XML
+|
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|
+
+|-
+|sxedit
+|?
+|[http://en.wikipedia.org/wiki/BSD_license BSD]
+|No
+|Standalone
+|https://github.com/gimsieke/sxedit
+
+|-
+|TSX (Simple xml and xslt editor & transformer)
+|pre-alpha
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|https://kenai.com/projects/tsx/pages/Home
+
+|-
+|TreeBeard
+|0.95 beta
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/treebeard/files/
+
+|-
+|TreeLine
+|2.0.2
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://treeline.bellz.org/index.html
+
+|-
+|tX - Tabular XML editor
+|1.2
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://www.gravitybind.com/news.php
+
+|-
+|tuxpad
+|0.6.9
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://code.google.com/p/tuxpad/
+
+|-
+|Umbraco XPath Evaluator
+|1.0
+|[http://en.wikipedia.org/wiki/MIT_License MIT]
+|No
+|Standalone
+|http://umbracoxpatheval.codeplex.com/
+
+|-
+|Veloeclipse
+|2.0.8
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Plugin
+|http://marketplace.eclipse.org/content/veloeclipse
+
+|-
+|WFE Wordfile Editor
+|1.4.1
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Plugin
+|http://marketplace.eclipse.org/content/wfe-wordfile-editor#.UdHXuticHz4
+
+|-
+|X2U XML Editor
+|?
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|[http://www.lumrix.net/xmleditor.php]
+
+|-
+|Xacobeo
+|0.13
+|[http://en.wikipedia.org/wiki/Artistic_License Artistic Licence]
+|No
+|Standalone
+|http://code.google.com/p/xacobeo/
+
+|-
+|[http://en.wikipedia.org/wiki/Xample Xample]
+|2.2
+|[http://en.wikipedia.org/wiki/Apache_License Apache License]
+|No
+|Standalone
+|http://freecode.com/projects/xample
+
+|-
+|Xcarecrows 4 XML 1.3.8
+|1.3.8
+|[http://en.wikipedia.org/wiki/Apache_License Apache License]
+|No
+|Plugin
+|http://marketplace.eclipse.org/content/xcarecrows-4-xml
+
+|-
+|Xdoc
+|1.03
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/xdoc/
+
+|-
+|[https://en.wikipedia.org/wiki/Xeditor Xeditor]
+|?
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.xeditor.com
+
+|-
+|Xeena
+|1.2
+|?
+|No
+|Standalone
+|http://www.alphaworks.ibm.com/tech/xeena/download
+
+|-
+|Xeena
+|1.2
+|?
+|No
+|Standalone
+|http://www.alphaworks.ibm.com/tech/xeena/download
+
+|-
+|XENtrant
+|0.2.2
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.treestages.com/
+
+|-
+|[http://en.wikipedia.org/wiki/Xerlin Xerlin]
+|1.3
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://sourceforge.net/projects/xerlin/
+
+|-
+|XicalXML-Editor
+|1.58
+|?
+|No
+|Standalone
+|http://sourceforge.net/projects/xical-xml.berlios/files/
+
+|-
+|XMEdil
+|0.4.1
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.brothersoft.com/xmedil-download-20791.html
+
+|-
+|XML Buddy
+|5.3
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.xml-buddy.com/
+
+|-
+|XML Code Editor
+|0.91 alpha
+|[http://en.wikipedia.org/wiki/MIT_License MIT]
+|No
+|Standalone
+|http://xmlcodeeditor.codeplex.com/releases/view/45990
+
+|-
+|XML Config Editor
+|1.1.1
+|MPL
+|No
+|Standalone
+|https://github.com/pstork/XmlConfigEditor
+
+|-
+|XML Configuration File Editor (XFCE)
+|1.8.4
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://www.softndesign.org/codes/python/xcfe/
+
+|-
+|XML Content Editor
+|7.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|
+
+|-
+|XML Copy Editor
+|1.2.1.3
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://xml-copy-editor.sourceforge.net/
+
+|-
+|XML Developer Toolbar
+|0.2
+|[http://en.wikipedia.org/wiki/Mozilla_Public_License MPL]
+|No
+|Plugin
+|http://xmldeveloper.mozdev.org/
+
+|-
+|XML Edit Pro
+|2.2
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://xmleditpro-2-2.soft-free-download.com/nl/
+
+|-
+|[http://en.wikipedia.org/wiki/XML_Editor XML Editor]
+|2.0.1.6
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.asaapplications.com/asa/
+
+|-
+|XML Editor Tool
+|6
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://sourceforge.net/projects/xmleditortool/
+
+|-
+|XML Explorer
+|4.0.5
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://xmlexplorer.codeplex.com/
+
+|-
+|XML Hack
+|1.0.2
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.sysonyx.com/xml/products/xmlhack/
+
+|-
+|xml hammer
+|1.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.xmlhammer.org/
+
+|-
+|XML Manager
+|1.0
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://code.google.com/p/xmlmanager/
+
+|-
+|XML Marker
+|2.1
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://symbolclick.com/
+
+|-
+|[http://en.wikipedia.org/wiki/XML_Notepad XML Notepad]
+|2.7.1.5
+|[http://en.wikipedia.org/wiki/Microsoft_Public_License Microsoft Public License]
+|No
+|Standalone
+|[https://github.com/microsoft/XmlNotepad]
+
+|-
+|XML Operator
+|3.06
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.xmloperator.net/download.htm
+
+|-
+|XML Slim
+|beta
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/xml-slim/
+
+|-
+|XML Studio
+|1.0 alpha
+|[http://en.wikipedia.org/wiki/Microsoft_Public_License Microsoft Public License]
+|No
+|Standalone
+|http://xmlstudio.codeplex.com/
+
+|-
+|XML Tree
+|1.9.3
+|?
+|No
+|Standalone
+|https://sites.google.com/site/alanstroop/-home-alan-downloads
+
+|-
+|XML Tree for Chrome
+|2.0.1
+|?
+|No
+|Plugin
+|https://chrome.google.com/webstore/detail/xml-tree/gbammbheopgpmaagmckhpjbfgdfkpadb
+
+|-
+|XML Viewer
+|4.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.mindfusion.eu/product1.html
+
+|-
+|XML Viewer Plus
+|1.0.1
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|[http://www.alexnolan.net/software/freexmleditor.htm link]
+
+|-
+|XML Vision Tool
+|1.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|[http://download.cnet.com/XML-Vision-Tool/3000-7241_4-10410518.html link]
+
+|-
+|XML Visualizer
+|2 built 7.0
+|[http://en.wikipedia.org/wiki/Common_Development_and_Distribution_License CDDL]
+|No
+|Plugin
+|http://xmlvisualizer.codeplex.com/
+
+|-
+|XML Webpad
+|1.0
+|[http://en.wikipedia.org/wiki/MIT_License MIT]
+|No
+|Standalone
+|http://xmlwebpad.codeplex.com/
+
+|-
+|XML Workbench lite
+|?
+|?
+|No
+|Standalone
+|http://sourceforge.net/projects/xmlwb/
+
+|-
+|XML Wrench
+|1.3.2.16
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.xmlwrench.com/download.html
+
+|-
+|XML+XSL
+|1.5.12
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|
+
+|-
+|xml-text-editor
+|0.0.3
+|[http://en.wikipedia.org/wiki/Apache_License Apache License]
+|No
+|Standalone
+|[https://github.com/kdekooter/xml-text-editor/ http://code.google.com/p/xml-text-editor/]
+
+|-
+|xmlj
+|0.6
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/xmlj/
+
+|-
+|XMLMate
+|1.4.3
+|[http://en.wikipedia.org/wiki/BSD_license BSD]
+|No
+|Standalone
+|http://code.google.com/p/xmlmate/
+
+|-
+|XMLOpt
+|1.0.0
+|?
+|No
+|Standalone
+|http://scriptella.javaforge.com/project/2412
+
+|-
+|XMLPad
+|3.02a
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://download.cnet.com/XmlPad/3000-7241_4-10252051.html
+
+|-
+|XMLPro
+|2.01
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.vervet.com
+
+|-
+|XMLQuire
+|1.17
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://qutoric.com/xmlquire/
+
+|-
+|XMLQuire Web Edition
+|1.0
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://qutoric.com/xmlquire/ce/
+
+|-
+|XmlShell
+|1.5
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.softgauge.com/index.htm
+
+|-
+|XMLSpear
+|3.10
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.donkeydevelopment.com/#downloads
+
+|-
+|XMLVisualiser
+|0.5b
+|?
+|No
+|Standalone
+|http://sourceforge.net/projects/xmlvisualizer/
+
+|-
+|XMLWriter
+|2.7
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://xmlwriter.net/
+
+|-
+|XNGR XML Browser
+|2.0 beta
+|[http://en.wikipedia.org/wiki/Mozilla_Public_License MPL]
+|No
+|Standalone
+|http://xngr.org/
+
+|-
+|Xopus
+|4.3
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://xopus.com/
+
+|-
+|Xpath Explorer
+|1.0
+|[http://en.wikipedia.org/wiki/BSD_license BSD]
+|No
+|Standalone
+|http://sourceforge.net/projects/xpe/
+
+|-
+|Xpontus
+|1.0.0.2
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://sourceforge.net/projects/xpontus/files/
+
+|-
+|Xray
+|2.1 build 10
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://download.cnet.com/XRay-XML-Editor/3010-7241_4-10166163.html
+
+|-
+|Xselerator
+|2.6
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://download.cnet.com/MarrowSoft-Xselerator/3010-7241_4-10068192.html
+
+|-
+|xsl:easy
+|4.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://download.cnet.com/xsl-easy/3000-7241_4-10445754.html
+
+|-
+|xsledit
+|?
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://code.google.com/p/xsledit/
+
+|-
+|XSL Editor
+|1.0.0.2
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Standalone
+|http://code.google.com/p/xsleditor/
+
+|-
+|xslfast
+|6.0
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.xslfast.com/
+
+|-
+|Xslide
+|0.2.2
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Plugin
+|http://www.menteith.com/wiki/xslide
+
+|-
+|Xstream
+|?
+|[http://en.wikipedia.org/wiki/BSD_license BSD]
+|No
+|Standalone
+|http://xstream.tigris.org/
+
+|-
+|Xtrans
+|1.8.0.2
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://www.simxtech.com/users/zc2/xtrans/
+
+|-
+|XtreeM
+|0.976
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Standalone
+|http://download.cnet.com/XTreeM/3000-7241_4-10337412.html
+
+|-
+|Ymacs
+|0.5
+|[http://en.wikipedia.org/wiki/BSD_license BSD]
+|No
+|Standalone
+|http://www.ymacs.org/
+
+|-
+|Zen Coding
+|0.7
+|[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
+|No
+|Plugin
+|http://marketplace.eclipse.org/content/zen-coding
+
+|}
+
+
