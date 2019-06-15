@@ -1,3 +1,5 @@
+<h2>List of XML Editors</h2>
+
 Below is a list of XML Editors. It's just a list. No feature comparison or recommendation. 
 
 {| class="wikitable sortable collapsible" border="1"
