@@ -232,7 +232,7 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 <h2>Archive: List of XML editors</h2>
 
-The following list contains XML editors that a not actively contained. Links may or not may work. Some projects are still downloadable and still good XML to use (For example XML Notepad or XML Copy Editor).
+The following list contains XML editors that are not actively developed. Links may or not may work. Some projects are still downloadable and still good to use (For example XML Notepad or XML Copy Editor).
 
 {| class="wikitable mw-sortable mw-collapsible mw-collapsed" border="1"
 |
