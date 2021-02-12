@@ -13,14 +13,14 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Adobe Framemaker
-|2019
+|16
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.adobe.com/products/framemaker.html
 
 |-
 |Alternate Textbrowser
-|3.390
+|3.900
 |[http://en.wikipedia.org/wiki/Freeware Freeware]
 |Standalone
 |http://www.alternate-tools.com/pages/c_textbrowser.php?lang=ENG
@@ -34,31 +34,24 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Edit Pad Pro
-|7.6.5
+|8.1.2
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.editpadpro.com/editxml.html
 
 |-
 |EditiX
-|2019
+|2021
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.editix.com/index.html
 
 |-
 |FontoXML
-|7.6.2
+|7.12
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |https://documentation.fontoxml.com/editor/latest/release-notes-3098633.html
-
-|-
-|HTML-KIT
-|2017.03.21
-|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
-|Standalone
-|http://www.htmlkit.com/
 
 |-
 |IQ-XML
@@ -69,7 +62,7 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |[http://en.wikipedia.org/wiki/Jedit Jedit XML Plugin]
-|5.5.0
+|5.6.0
 |[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
 |Plugin
 |http://www.jedit.org/
@@ -83,21 +76,21 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Liquid XML Studio
-|2019
+|2020
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.liquid-technologies.com/
 
 |-
 |Lope Edit
-|5.8
+|5.8.1
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |[https://www.lopesoft.com/index.php/en/lopeedit/changelog http://www.lopesoft.com/en/lopeedit/download]
 
 |-
 |MyEclipse
-|2019.4.0
+|2020.9.16
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.myeclipseide.com/module-htmlpages-display-pid-15.html
@@ -111,14 +104,14 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |[http://en.wikipedia.org/wiki/Oxygen_XML_Editor Oxygen XML Editor]
-|21.1
+|23
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.oxygenxml.com/
 
 |-
 |Qxmledit
-|0.9.13
+|0.9.16
 |[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
 |Standalone
 |[http://qxmledit.org/ http://code.google.com/p/qxmledit/]
@@ -132,7 +125,7 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |StructuredXmlEditor
-|1.8.0
+|1.10.0
 |Apache
 |Standalone
 |https://github.com/infinity8/StructuredXmlEditor
@@ -153,28 +146,28 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Webtools Platform
-|3.13
+|3.20
 |[http://en.wikipedia.org/wiki/Eclipse_Public_License EPL]
 |Plugin
 |http://www.eclipse.org/webtools/
 
 |-
 |[http://en.wikipedia.org/wiki/XMetaL XMetaL]
-|14.0
+|15.0
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://na.justsystems.com/content-xmetal-author
 
 |-
 |XML Tree Editor
-|0.1.0.32
+|0.1.0.35
 |[http://en.wikipedia.org/wiki/GNU_GPL GNU GPL]
 |Standalone
 |http://sourceforge.net/projects/xmltreeeditor
 
 |-
 |XMLBlueprint
-|16.190615
+|17.20201109
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.xmlblueprint.com/
@@ -188,21 +181,21 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |XMLMind
-|9.0
+|9.4.1
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.xmlmind.com/xmleditor/
 
 |-
 |Xmplify
-|1.9.1
+|1.9.6
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://xmplifyapp.com
 
 |-
 |[http://en.wikipedia.org/wiki/XMLSpy XMLSpy]
-|2019
+|2021
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.altova.com/xmlspy.html
@@ -213,13 +206,6 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://xponentsoftware.com/
-
-|-
-|XSEMMEL
-|09-APR-2017
-|[http://en.wikipedia.org/wiki/BSD_license BSD]
-|Standalone
-|https://github.com/fcarver/xsemmel
 
 |-
 |Xonomy
@@ -611,6 +597,14 @@ The following list contains XML editors that are not actively developed. Links m
 |No
 |Standalone
 |http://gregsxmleditor.codeplex.com/
+
+|-
+|HTML-KIT
+|2017.03.21
+|[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
+|No
+|Standalone
+|http://www.htmlkit.com/
 
 |-
 |Infox
@@ -1395,6 +1389,14 @@ The following list contains XML editors that are not actively developed. Links m
 |No
 |Standalone
 |http://download.cnet.com/XRay-XML-Editor/3010-7241_4-10166163.html
+
+|-
+|XSEMMEL
+|09-APR-2017
+|[http://en.wikipedia.org/wiki/BSD_license BSD]
+|No
+|Standalone
+|https://github.com/fcarver/xsemmel
 
 |-
 |Xselerator
