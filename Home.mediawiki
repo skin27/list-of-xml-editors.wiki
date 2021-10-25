@@ -69,7 +69,7 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Liquid XML Studio
-|2020
+|2021
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.liquid-technologies.com/
@@ -83,7 +83,7 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |MyEclipse
-|2020.9.16
+|2021.5.24
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.myeclipseide.com/module-htmlpages-display-pid-15.html
@@ -97,7 +97,7 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |[http://en.wikipedia.org/wiki/Oxygen_XML_Editor Oxygen XML Editor]
-|23
+|24
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.oxygenxml.com/
@@ -111,10 +111,10 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Smart Dataset-XML Viewer 
-|2018-06-21
+|2021-10-09
 |[http://en.wikipedia.org/wiki/Freeware Freeware]
 |Standalone
-|https://sourceforge.net/projects/smart-sds-xml-viewer/
+|https://sourceforge.net/projects/smart-submission-dataset-viewe/
 
 |-
 |StructuredXmlEditor
@@ -139,14 +139,14 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Webtools Platform
-|3.20
+|3.23
 |[http://en.wikipedia.org/wiki/Eclipse_Public_License EPL]
 |Plugin
 |http://www.eclipse.org/webtools/
 
 |-
 |[http://en.wikipedia.org/wiki/XMetaL XMetaL]
-|15.0
+|16.0
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://na.justsystems.com/content-xmetal-author
@@ -160,7 +160,7 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |XMLBlueprint
-|17.20201109
+|18.2021.10.11
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.xmlblueprint.com/
@@ -174,14 +174,14 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |XMLMind
-|9.4.1
+|9.5.1
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.xmlmind.com/xmleditor/
 
 |-
 |Xmplify
-|1.9.6
+|1.10.3
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://xmplifyapp.com
@@ -195,17 +195,10 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Xponent XML Max
-|4.6.0.2
+|4.6.2.2
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://xponentsoftware.com/
-
-|-
-|Xonomy
-|3.5.0
-|[http://en.wikipedia.org/wiki/MIT_license MIT]
-|Standalone
-|https://github.com/michmech/xonomy/
 
 |}
 
@@ -1014,6 +1007,14 @@ The following list contains XML editors that are not actively developed. Links m
 |No
 |Standalone
 |http://sourceforge.net/projects/xical-xml.berlios/files/
+
+|-
+|Xonomy
+|3.5.0
+|[http://en.wikipedia.org/wiki/MIT_license MIT]
+|No
+|Standalone
+|https://github.com/michmech/xonomy/
 
 |-
 |XMEdil
