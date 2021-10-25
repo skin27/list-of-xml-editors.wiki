@@ -13,14 +13,14 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Adobe Framemaker
-|16
+|12
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.adobe.com/products/framemaker.html
 
 |-
 |Alternate Textbrowser
-|3.900
+|4.0303
 |[http://en.wikipedia.org/wiki/Freeware Freeware]
 |Standalone
 |http://www.alternate-tools.com/pages/c_textbrowser.php?lang=ENG
@@ -34,7 +34,7 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 
 |-
 |Edit Pad Pro
-|8.1.2
+|8.2.6
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |http://www.editpadpro.com/editxml.html
@@ -52,13 +52,6 @@ Below is a list of XML Editors. It's just a list. No feature comparison or recom
 |[http://en.wikipedia.org/wiki/Proprietary_software Proprietary]
 |Standalone
 |https://documentation.fontoxml.com/editor/latest/release-notes-3098633.html
-
-|-
-|IQ-XML
-|6.0.9056
-|[http://en.wikipedia.org/wiki/Freeware Freeware]
-|Plugin
-|http://www.paresi.net/clarion/
 
 |-
 |[http://en.wikipedia.org/wiki/Jedit Jedit XML Plugin]
@@ -613,6 +606,14 @@ The following list contains XML editors that are not actively developed. Links m
 |No
 |Standalone
 |http://www.pabloware.com/infox.html
+
+|-
+|IQ-XML
+|6.0.9056
+|[http://en.wikipedia.org/wiki/Freeware Freeware]
+|No
+|Plugin
+|http://www.paresi.net/clarion/
 
 |-
 |iXedit
